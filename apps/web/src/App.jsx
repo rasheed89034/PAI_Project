@@ -1123,7 +1123,8 @@ import { useEffect, useRef, useState } from "react";
 import { FilesetResolver, HandLandmarker } from "@mediapipe/tasks-vision";
 import "./App.css";
 
-const WS_URL = "ws://localhost:8000/ws/predict";
+// const WS_URL = "ws://localhost:8000/ws/predict";
+const WS_URL = import.meta.env.VITE_WS_URL || "ws://localhost:8000/ws/predict";
 const TRAINED_WORDS = [
   "I", "apple", "can", "get", "good", "have", "help", "how", "like",
   "love", "my", "no", "sorry", "thank-you", "want", "yes", "you", "your",
