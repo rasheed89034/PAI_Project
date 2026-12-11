@@ -1,0 +1,29 @@
+# .venv/
+# __pycache__/
+# *.pyc
+# node_modules/
+# data/landmarks/
+# data/splits/
+# outputs/
+# .DS_Store
+
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / React
+apps/web/node_modules/
+apps/web/dist/
+
+# Large local datasets (keep models/ for deployment!)
+/asl_dataset/
+/words/
+data/landmarks/
+data/phone_samples/
+outputs/
+
+# macOS / IDE
+.DS_Store
+.vscode/

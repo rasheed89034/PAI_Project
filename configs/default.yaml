@@ -1,0 +1,5 @@
+# All paths are relative to the project root (PAIProject)
+paths:
+  alphanumeric_dir: asl_dataset
+  words_dir: words
+  report: data/reports/dataset_report.json

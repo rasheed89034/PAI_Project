@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -e
+source .venv/bin/activate
+python tools/inspect_dataset.py
+python training/extract_landmarks.py
+python training/build_splits.py
+python training/train_alphanumeric.py
+python training/train_words.py
+python training/evaluate.py

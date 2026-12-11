@@ -1,0 +1,30 @@
+{
+  "feature_set": "two_hand",
+  "distances": false,
+  "n_features": 129,
+  "n_classes": 18,
+  "best_epoch": 10,
+  "val_accuracy": 0.6363636363636364,
+  "test_accuracy": 0.6716417910447762,
+  "baseline": {
+    "val_acc": 0.696969696969697,
+    "test_acc": 0.7164179104477612
+  },
+  "train_real": 310,
+  "train_augmented": 6200,
+  "hyperparameters": {
+    "copies": 20,
+    "epochs": 300,
+    "patience": 25,
+    "batch": 64,
+    "lr": 0.001,
+    "dropout": 0.3,
+    "seed": 0,
+    "distances": false,
+    "baseline": true
+  },
+  "onnx_verified": true,
+  "normalization": "asl_core.normalize.normalize_hand (left hands mirrored, rotate=False)",
+  "torch": "2.15.0",
+  "trained_at": "2026-12-09T23:21:43"
+}

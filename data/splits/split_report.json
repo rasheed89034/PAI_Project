@@ -1,0 +1,284 @@
+{
+  "seed": 42,
+  "alphanumeric": {
+    "val_hand": "hand3",
+    "test_hand": "hand4",
+    "counts": {
+      "0": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "1": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "2": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "3": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "4": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "5": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "6": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "7": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "8": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "9": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "a": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "b": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "c": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "d": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "e": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "f": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "g": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "h": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "i": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "j": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "k": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "l": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "m": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "n": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "o": {
+        "train": 58,
+        "val": 5,
+        "test": 5
+      },
+      "p": {
+        "train": 60,
+        "val": 5,
+        "test": 4
+      },
+      "q": {
+        "train": 59,
+        "val": 5,
+        "test": 5
+      },
+      "r": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "s": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "t": {
+        "train": 55,
+        "val": 5,
+        "test": 5
+      },
+      "u": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "v": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "w": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "x": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "y": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      },
+      "z": {
+        "train": 60,
+        "val": 5,
+        "test": 5
+      }
+    }
+  },
+  "words": {
+    "counts": {
+      "I": {
+        "train": 25,
+        "val": 3,
+        "test": 6
+      },
+      "apple": {
+        "train": 15,
+        "val": 5,
+        "test": 6
+      },
+      "can": {
+        "train": 14,
+        "val": 3,
+        "test": 1
+      },
+      "get": {
+        "train": 11,
+        "val": 3,
+        "test": 1
+      },
+      "good": {
+        "train": 14,
+        "val": 2,
+        "test": 5
+      },
+      "have": {
+        "train": 12,
+        "val": 4,
+        "test": 5
+      },
+      "help": {
+        "train": 24,
+        "val": 4,
+        "test": 4
+      },
+      "how": {
+        "train": 10,
+        "val": 6,
+        "test": 4
+      },
+      "like": {
+        "train": 27,
+        "val": 4,
+        "test": 6
+      },
+      "love": {
+        "train": 17,
+        "val": 3,
+        "test": 1
+      },
+      "my": {
+        "train": 18,
+        "val": 3,
+        "test": 1
+      },
+      "no": {
+        "train": 17,
+        "val": 2,
+        "test": 6
+      },
+      "sorry": {
+        "train": 16,
+        "val": 3,
+        "test": 3
+      },
+      "thank-you": {
+        "train": 28,
+        "val": 4,
+        "test": 4
+      },
+      "want": {
+        "train": 15,
+        "val": 1,
+        "test": 3
+      },
+      "yes": {
+        "train": 17,
+        "val": 4,
+        "test": 2
+      },
+      "you": {
+        "train": 14,
+        "val": 6,
+        "test": 3
+      },
+      "your": {
+        "train": 16,
+        "val": 6,
+        "test": 6
+      }
+    },
+    "warnings": []
+  }
+}

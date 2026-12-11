@@ -1,0 +1,27 @@
+{
+  "feature_set": "single",
+  "distances": false,
+  "n_features": 63,
+  "n_classes": 36,
+  "best_epoch": 84,
+  "val_accuracy": 0.8944444444444445,
+  "test_accuracy": 0.9385474860335196,
+  "baseline": null,
+  "train_real": 2152,
+  "train_augmented": 8608,
+  "hyperparameters": {
+    "copies": 4,
+    "epochs": 300,
+    "patience": 25,
+    "batch": 64,
+    "lr": 0.001,
+    "dropout": 0.3,
+    "seed": 0,
+    "distances": false,
+    "baseline": false
+  },
+  "onnx_verified": true,
+  "normalization": "asl_core.normalize.normalize_hand (left hands mirrored, rotate=False)",
+  "torch": "2.15.0",
+  "trained_at": "2026-12-09T23:20:30"
+}
